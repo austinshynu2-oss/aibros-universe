@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIBROS | Learn Build Code</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">AIBROS<span>.</span></div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#profile">Profile</a>
+        <a href="#games">Games</a>
+        <a href="#playground">Code Lab</a>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <p class="tag">LEARN • BUILD • CODE</p>
+    <h1>CODE YOUR<br>OWN WORLD.</h1>
+    <p>Welcome to AIBROS! Explore coding, build projects and play games.</p>
+    <button onclick="goTo('games')">EXPLORE GAMES</button>
+</section>
+
+<section id="about">
+    <h2>WELCOME TO AIBROS</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>💻 Learn Coding</h3>
+            <p>Explore HTML, CSS and JavaScript.</p>
+        </div>
+        <div class="card">
+            <h3>🧩 Build Projects</h3>
+            <p>Turn your ideas into real projects.</p>
+        </div>
+        <div class="card">
+            <h3>⚡ Be Creative</h3>
+            <p>Experiment and discover new things.</p>
+        </div>
+    </div>
+</section>
+
+<section id="profile">
+    <h2>YOUR PROFILE</h2>
+    <div class="panel">
+        <h3 id="welcome">Welcome, Coder!</h3>
+        <input id="username" type="text" maxlength="20"
+               placeholder="Enter your nickname">
+        <button onclick="saveProfile()">Save Profile</button>
+        <button class="secondary" onclick="clearProfile()">Clear Profile</button>
+        <p id="profileMessage"></p>
+    </div>
+</section>
+
+<section id="games">
+    <h2>AIBROS ARCADE 🎮</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>⌨️ Code Catcher</h3>
+            <p>Catch code symbols and avoid bugs!</p>
+            <button onclick="startGame('catch')">PLAY</button>
+        </div>
+
+        <div class="card">
+            <h3>⚡ Reaction Test</h3>
+            <p>Test your reaction speed!</p>
+            <button onclick="startGame('reaction')">PLAY</button>
+        </div>
+
+        <div class="card">
+            <h3>🔢 Number Guess</h3>
+            <p>Guess the secret number!</p>
+            <button onclick="startGame('guess')">PLAY</button>
+        </div>
+    </div>
+
+    <div id="gameArea" class="panel">
+        <h3>Choose a game to begin!</h3>
+    </div>
+</section>
+
+<section id="playground">
+    <h2>💻 AIBROS CODE LAB</h2>
+    <p>Write your code and see what happens!</p>
+
+    <div class="editor">
+        <div>
+            <h3>HTML</h3>
+            <textarea id="htmlCode"><h1>Hello AIBROS!</h1>
+<p>I am learning coding.</p>
+<button onclick="alert('Awesome coding!')">
+Click me!
+</button></textarea>
+        </div>
+
+        <div>
+            <h3>CSS</h3>
+            <textarea id="cssCode">body {
+    background: #10102b;
+    color: white;
+    text-align: center;
+    font-family: Arial;
+    padding: 30px;
+}
+
+button {
+    background: cyan;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+}</textarea>
+        </div>
+
+        <div>
+            <h3>JavaScript</h3>
+            <textarea id="jsCode">console.log("Hello AIBROS!");
+</textarea>
+        </div>
+    </div>
+
+    <button onclick="runCode()">▶ RUN CODE</button>
+    <button class="secondary" onclick="resetCode()">RESET</button>
+
+    <h3>LIVE PREVIEW</h3>
+    <iframe id="preview" sandbox="allow-scripts"></iframe>
+</section>
+
+<footer>
+    <h2>AIBROS 💜</h2>
+    <p>Learn • Build • Code</p>
+    <p>© 2026 AIBROS. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
